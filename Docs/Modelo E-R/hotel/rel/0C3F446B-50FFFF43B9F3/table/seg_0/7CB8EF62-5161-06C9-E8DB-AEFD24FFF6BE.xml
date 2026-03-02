@@ -1,0 +1,47 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7CB8EF62-5161-06C9-E8DB-AEFD24FFF6BE" name="amenidad">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>7DE99BB5-A896-3673-3EE6-7AF6E6A6F6CE</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_amenidad" id="4F198C02-BB9A-7847-C9C9-DC692A0F3AA3">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>2AA142ED-7F2E-C78D-2CA3-94CDA0CCEBB8</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="477422F3-74B9-0594-5740-3092D5C70069">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>89AD754C-65C9-1CB1-F786-12B983F68AC2</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7B25BF94-1981-A42A-61AD-2FD31C826DAC" name="amenidad_PK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>961AD88B-1F07-0D22-4AC5-E617221F8BB3</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4F198C02-BB9A-7847-C9C9-DC692A0F3AA3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="98A64636-59AF-AD02-7C69-74974FCF7F0D" name="habitacion">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:17:43 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_habitacion" id="EF3CC629-3FE7-7167-CF82-5A7EDDAEBF33">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:17:48 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="num_habitacion" id="8F44E32F-AAD0-6DB7-528D-E584E7EB5BE1">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:18:40 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_hotel_tipo" id="D52EF80F-9BAD-1AAC-25D8-55C246BD2F2D">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:19:30 UTC</createdTime>
+<generatorID>D08E52AB-21A8-2443-0B09-9E8692767B95</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<referedAttribute>40034D99-BB2E-974D-C0E7-0D27A6CAA6BF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D71AF1AA-CD13-E7C5-F144-33A3CAFE4AD9" name="pk_idhabitacion">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:18:19 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>EF3CC629-3FE7-7167-CF82-5A7EDDAEBF33</newElementsIDs>
+<usedAttributes>
+<attributeRef>EF3CC629-3FE7-7167-CF82-5A7EDDAEBF33</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

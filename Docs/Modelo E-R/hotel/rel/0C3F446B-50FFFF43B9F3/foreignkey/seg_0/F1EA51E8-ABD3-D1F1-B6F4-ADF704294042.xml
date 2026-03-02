@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F1EA51E8-ABD3-D1F1-B6F4-ADF704294042" containerWithKeyObject="A11F7A17-9E86-5DF2-0C10-A3F4E0167905" localFKIndex="B5BE00E6-94CE-9034-75E4-D7D2ABE9DC72" name="Relation_21_Hotel_Tipo_Habitacion_FK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>2C9ED34D-735F-1C98-8CCC-A2CE2C0782C1</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<referredTableLongName>Hotel_Tipo_Habitacion</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>25CF2C24-19AC-4B53-0DE8-6286FB25C3BD</referredTableID>
+<keyObject>BE4B1D9D-E259-EE96-38F3-97B093215CA6</keyObject>
+<referredKeyID>BE4B1D9D-E259-EE96-38F3-97B093215CA6</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_hotel_tipo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

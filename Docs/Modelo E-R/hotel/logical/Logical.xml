@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="C0B4AAD2-6553-562B-38A8-0F4EADBAD775" mainViewID="1C669796-9D61-1E34-F380-D3B299904765">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 00:34:28 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

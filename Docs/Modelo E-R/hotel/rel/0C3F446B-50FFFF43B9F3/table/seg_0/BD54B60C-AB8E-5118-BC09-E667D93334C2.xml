@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BD54B60C-AB8E-5118-BC09-E667D93334C2" name="Hotel_Tipo_Cama">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>8F3079D4-B6A0-5842-0265-3CA67DB7B44A</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_hotel_tipo" id="BE7EA967-43C4-942E-CEF1-6A793339223A">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>E0AC3CD0-4299-B5AD-44FC-810A55D6E4EC</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_tipo_cama" id="A9051B36-5F9E-A22F-F580-C8D4CC6B8E9C">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>409A5A8F-107C-1BD4-1905-8BE829F4AB31</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad" id="88A00229-AFD7-B078-E591-194540C3348A">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>A65E9470-9406-9E17-0C43-B6390264C83C</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Hotel_Tipo_Habitacion_id_hotel_tipo" id="D3279E66-6792-16FE-41AE-3DC8134E7C86">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>43A0B105-6B42-E6F7-BDA4-F62573608B6A</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AA8405A2-8257-CF9B-CC6B-3F2707FD83D5" referredColumn="1040D824-44C6-F584-D31B-83E130FBA66F"/>
+</associations>
+</Column>
+<Column name="tipo_cama_id_tipo_cama" id="36B831FB-3B16-3973-596D-3C466C7E262A">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>81C261D4-0273-81E9-C256-EC05E84AAD3A</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EE50FE4B-D942-DE1F-1100-5FD0895CC59E" referredColumn="D0DA4CBA-0CA5-00F9-5694-6989E867B52D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E9AA59AD-74E3-AFD0-450F-D1AD47FCE78E" name="Hotel_Tipo_Cama_PK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>80256E4E-EC27-CD47-125B-7D09A0497122</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BE7EA967-43C4-942E-CEF1-6A793339223A"/>
+<colUsage columnID="A9051B36-5F9E-A22F-F580-C8D4CC6B8E9C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A0488F42-372A-9F4D-7290-72A85D5F747C" name="Hotel_Tipo_Cama_tipo_cama_FK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>F882954E-DC85-0980-9C64-4FE1857CE2CE</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="36B831FB-3B16-3973-596D-3C466C7E262A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0D56E42B-05CD-55F0-2562-793C5AF908EB" name="Hotel_Tipo_Cama_Hotel_Tipo_Habitacion_FK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>D03C0DBF-02C1-B1C2-A1D0-556FCCEBC0AC</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D3279E66-6792-16FE-41AE-3DC8134E7C86"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A11F7A17-9E86-5DF2-0C10-A3F4E0167905" name="Relation_21">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Hotel_Tipo_Habitacion_id_hotel_tipo" id="413A5456-9346-E6EA-02D0-8102DB9056DA">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F1EA51E8-ABD3-D1F1-B6F4-ADF704294042" referredColumn="1040D824-44C6-F584-D31B-83E130FBA66F"/>
+</associations>
+</Column>
+<Column name="Tipo_vista_id_tipo_vista" id="A0212CEB-26AA-B82D-82FA-D1ED4D14952C">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EE7850E4-2B78-D4C5-E9BE-116BA9F7539D" referredColumn="E86EDD64-6FCD-A7D5-5A0A-C023D517B9A4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C4570C2B-8D96-64A3-30AF-49DCD674DFD2" name="Relation_21_PK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="413A5456-9346-E6EA-02D0-8102DB9056DA"/>
+<colUsage columnID="A0212CEB-26AA-B82D-82FA-D1ED4D14952C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B5BE00E6-94CE-9034-75E4-D7D2ABE9DC72" name="Relation_21_Hotel_Tipo_Habitacion_FK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>2C9ED34D-735F-1C98-8CCC-A2CE2C0782C1</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="413A5456-9346-E6EA-02D0-8102DB9056DA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DED8656C-C6A7-368B-C853-E1E1E6069231" name="Relation_21_Tipo_vista_FK">
+<createdBy>viviana</createdBy>
+<createdTime>2026-03-02 00:56:06 UTC</createdTime>
+<generatorID>2C9ED34D-735F-1C98-8CCC-A2CE2C0782C1</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A0212CEB-26AA-B82D-82FA-D1ED4D14952C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1704CAFA-F26A-8CBB-A89C-198C1F641F4A" name="Hotel_Tipo_Amenidad ">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 15:35:07 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_hotel_tipo" id="595C4575-0019-C2B8-779A-6424C058484B">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 15:36:15 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_amenidad" id="B02F3EA1-2AC4-44E3-4F90-F7220C68AD15">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 15:37:00 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_hotel_tipo1" id="CA1F3E19-3130-2892-3DB5-F34959FB208E">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-28 22:40:58 UTC</createdTime>
+<generatorID>C4370811-8E8A-42FB-DA48-D16550425201</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<referedAttribute>40034D99-BB2E-974D-C0E7-0D27A6CAA6BF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_amenidad1" id="79A44232-4FD0-836A-2F41-14DA5BB6DABE">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-28 22:41:22 UTC</createdTime>
+<generatorID>8699074A-0690-288B-41F1-166E9250703B</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<referedAttribute>2AA142ED-7F2E-C78D-2CA3-94CDA0CCEBB8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="03E0A3D0-A62A-A5FD-66D6-F2A808FB0875" name="pk ">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 15:36:39 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<pk>true</pk>
+<newElementsIDs>595C4575-0019-C2B8-779A-6424C058484B,B02F3EA1-2AC4-44E3-4F90-F7220C68AD15</newElementsIDs>
+<usedAttributes>
+<attributeRef>595C4575-0019-C2B8-779A-6424C058484B</attributeRef>
+<attributeRef>B02F3EA1-2AC4-44E3-4F90-F7220C68AD15</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="430439CA-74C4-53C7-6CD3-0A59721A5899" name="pk2">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 15:37:59 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<newElementsIDs>B02F3EA1-2AC4-44E3-4F90-F7220C68AD15</newElementsIDs>
+<usedAttributes>
+<attributeRef>B02F3EA1-2AC4-44E3-4F90-F7220C68AD15</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8F3079D4-B6A0-5842-0265-3CA67DB7B44A" name="Hotel_Tipo_Cama">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 02:13:40 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_hotel_tipo" id="E0AC3CD0-4299-B5AD-44FC-810A55D6E4EC">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 02:15:00 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_cama" id="409A5A8F-107C-1BD4-1905-8BE829F4AB31">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 02:15:36 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cantidad" id="A65E9470-9406-9E17-0C43-B6390264C83C">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 02:15:56 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_hotel_tipo1" id="43A0B105-6B42-E6F7-BDA4-F62573608B6A">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 02:32:51 UTC</createdTime>
+<generatorID>D03C0DBF-02C1-B1C2-A1D0-556FCCEBC0AC</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<referedAttribute>40034D99-BB2E-974D-C0E7-0D27A6CAA6BF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_cama1" id="81C261D4-0273-81E9-C256-EC05E84AAD3A">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 02:33:07 UTC</createdTime>
+<generatorID>F882954E-DC85-0980-9C64-4FE1857CE2CE</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<referedAttribute>2F2BF2FE-CF1D-56B0-A061-41CEBEF218B1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="80256E4E-EC27-CD47-125B-7D09A0497122" name="PK_Tipo_habitacion_cama">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 02:16:23 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>E0AC3CD0-4299-B5AD-44FC-810A55D6E4EC,409A5A8F-107C-1BD4-1905-8BE829F4AB31</newElementsIDs>
+<usedAttributes>
+<attributeRef>E0AC3CD0-4299-B5AD-44FC-810A55D6E4EC</attributeRef>
+<attributeRef>409A5A8F-107C-1BD4-1905-8BE829F4AB31</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

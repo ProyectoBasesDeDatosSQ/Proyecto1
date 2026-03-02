@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="E1D16F96-A4CE-8D4D-21A5-2CE7400E1B00">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 00:34:28 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

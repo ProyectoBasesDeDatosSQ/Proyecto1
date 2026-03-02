@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_15" directorySegmentName="seg_0" id="8699074A-0690-288B-41F1-166E9250703B">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-28 22:41:22 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<sourcePk>961AD88B-1F07-0D22-4AC5-E617221F8BB3</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>7DE99BB5-A896-3673-3EE6-7AF6E6A6F6CE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1704CAFA-F26A-8CBB-A89C-198C1F641F4A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

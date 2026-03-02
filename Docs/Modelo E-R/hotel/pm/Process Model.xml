@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="BDD1FCD6-8E0A-20C6-A9D6-B05A14E88DC9">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 00:34:28 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

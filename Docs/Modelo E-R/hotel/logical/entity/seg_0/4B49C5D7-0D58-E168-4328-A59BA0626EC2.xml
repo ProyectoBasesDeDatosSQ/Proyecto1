@@ -1,0 +1,160 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4B49C5D7-0D58-E168-4328-A59BA0626EC2" name="Reserva">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:50:14 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_reserva" id="C25B52A0-644E-B1E7-4D05-E471FDB2002F">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:50:24 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="codigo_confirmacion" id="042AD141-A2CA-D459-C8D6-839C0FE2C612">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:50:54 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_entrada" id="649BCDAF-5385-A395-7810-A73B23D84111">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:51:11 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_salida" id="6AB06BFC-7615-E189-CC41-4EC0C0C6D9CD">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:51:25 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="num_adultos" id="F44CCC87-589C-4ABE-D305-376BCDF378DB">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:51:33 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="num_menores_3" id="202884F4-E138-DC9C-CD4C-3736A25A77D3">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:51:50 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="precio_total" id="2643D020-6344-F818-426B-FB6DB1ED8E1F">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:52:00 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="605E7EFE-0013-1396-9226-C606C9D20EE4">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:52:17 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_cliente" id="2D684DBA-B7E2-5239-42BD-F44AE0ABCAC7">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:53:06 UTC</createdTime>
+<generatorID>3CE60CA6-E76C-2A58-6566-7087C72EDC5C</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<referedAttribute>E5E0740D-3357-C95D-9A37-032D58317E80</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_habitacion" id="6A7D5AEE-F765-FA38-7610-9A811AA4D119">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:54:13 UTC</createdTime>
+<generatorID>98002564-1E9A-48B0-412A-F088351F56CA</generatorID>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>EF3CC629-3FE7-7167-CF82-5A7EDDAEBF33</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F75B40F8-6087-7488-7100-5F13402FDD1D" name="pkreserva">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 01:50:34 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<engineerTo>
+<item key="0C3F446B-85F6-EC74-F650-50FFFF43B9F3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>C25B52A0-644E-B1E7-4D05-E471FDB2002F</newElementsIDs>
+<usedAttributes>
+<attributeRef>C25B52A0-644E-B1E7-4D05-E471FDB2002F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

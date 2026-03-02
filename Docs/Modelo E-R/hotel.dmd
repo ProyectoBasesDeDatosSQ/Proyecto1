@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="hotel" id="876728D4-086E-1F2C-4B72-FF6974868902" version="3.5">
+<createdBy>viviana</createdBy>
+<createdTime>2026-02-27 00:34:28 UTC</createdTime>
+<ownerDesignName>hotel</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>876728D4-086E-1F2C-4B72-FF6974868902</designId>
+</OSDM_Design>
